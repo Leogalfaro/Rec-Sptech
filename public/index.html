@@ -147,7 +147,7 @@
             spanID.innerHTML = "ID: <b>" + item.id + "</b>";
             spanTitulo.innerHTML = "Título: <b>" + item.titulo + "</b>";
             spanPrecoCompra.innerHTML = "Preço de Compra (R$): <b>" + item.precoCompra + "<b>";
-            spanPrecoVenda.innerHTML = "Preço de Venda (R$): <b>" + precoVendaNovo.toFixed(2) + "<b>";
+            spanPrecoVenda.innerHTML = "Preço de Venda (R$): <b>" + Number(precoVendaNovo).toFixed(2) + "<b>";
             spanAutor.innerHTML = "Autor do Livro: <b>" + item.nomeAutor + "<b>";
             spanGenero.innerHTML = "Gênero: <b>" + item.nomeGenero + "<b>";
             spanQtd_estoque.innerHTML = "Quantidade em Estoque: <b>" + item.qtd_estoque + "<b>";
